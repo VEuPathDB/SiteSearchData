@@ -33,6 +33,7 @@ workflow {
     ['ApiCommon', 'AmoebaDB'],
     ['ApiCommon', 'CryptoDB'],
     ['ApiCommon', 'GiardiaDB'],
+    ['ApiCommon', 'HelminthDB'],
     ['ApiCommon', 'MicrosporidiaDB'],
     ['ApiCommon', 'PiroplasmaDB'],
     ['ApiCommon', 'TrichDB'],
